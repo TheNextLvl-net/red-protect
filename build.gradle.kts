@@ -29,7 +29,7 @@ dependencies {
     compileOnly("net.thenextlvl:protect:3.4.1")
 
     implementation("net.thenextlvl.core:files:4.0.0-pre1")
-    implementation("net.thenextlvl.version-checker:modrinth-paper:1.0.1")
+    implementation("net.thenextlvl.version-checker:modrinth-paper:1.0.2")
     implementation("net.thenextlvl:i18n:2.0.0")
     implementation("org.bstats:bstats-bukkit:3.2.1")
     implementation(platform("com.intellectualsites.bom:bom-newest:1.57-SNAPSHOT"))
